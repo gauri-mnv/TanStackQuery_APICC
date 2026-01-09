@@ -3,6 +3,12 @@
     "start": "node server.js"
   },
   "devDependencies": {
+    "@tanstack/eslint-plugin-query": "^5.91.2",
+    "@types/react": "^19.2.7",
     "json-server": "^0.17.4"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.16",
+    "react": "^19.2.3"
   }
 }
