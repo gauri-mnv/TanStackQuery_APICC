@@ -205,3 +205,19 @@ Created as part of a Vite + React + TypeScript project.
 ---
 
 **Note**: Make sure your backend API server is running before starting the development server.
+
+
+TanStack Query
+✅ useQuery — Used in useTodosIds(), useProjects(), useProduct()
+✅ useMutation — Used in useCreateTodo(), useUpdateTodo(), useDeleteTodo()
+✅ Caching — placeholderData, queryClient.getQueryData(), cache optimization in useProduct()
+✅ Loading/error states — isLoading, isError, isPending, isFetching with UI states
+✅ Refetching — invalidateQueries() in mutation onSettled callbacks
+✅ useInfiniteQuery — Used in useProducts() for infinite scroll
+✅ useQueries — Used in useTodos() for parallel queries
+API concepts and coordination
+✅ REST basics — GET, POST, PUT, DELETE implemented
+✅ HTTP methods — All four methods used (GET, POST, PUT, DELETE)
+⚠️ Status codes — Axios handles them, but not explicitly checked/displayed
+✅ Error handling — isError, error states in UI, error handling in mutations
+✅ FE–BE model alignment — TypeScript interfaces (Product, Project, Todo) match API responses
